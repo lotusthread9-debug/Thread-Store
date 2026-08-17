@@ -1,4 +1,5 @@
 import Reveal from "../components/Reveal";
+import banner2 from "../assets/banner2.jpeg";
 
 const About = () => {
   return (
@@ -16,11 +17,9 @@ const About = () => {
 
                 {/* Image Frame */}
                 <div className="relative aspect-4/5 overflow-hidden rounded-2xl sm:rounded-3xl border border-stone-200/80 bg-stone-100 shadow-xl">
-                  <img
-                    src= "\src\assets\banner2.jpeg"
-                    alt="Thread manufacturing process"
-                    className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  <img src={banner2} alt="Banner 2" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                   />
+
                   <div className="absolute inset-0 bg-linear-to-t from-stone-900/30 via-transparent to-transparent" />
                 </div>
 

@@ -1,5 +1,5 @@
 import Reveal from "../components/Reveal";
-
+import banner from "../assets/banner.jpg";
 const Hero = () => {
   return (
     <section
@@ -64,11 +64,7 @@ const Hero = () => {
             
             {/* Main Hero Card Container */}
             <div className="relative aspect-4/5 sm:aspect-4/3 md:aspect-4/5 overflow-hidden rounded-2xl sm:rounded-3xl border border-stone-200/80 bg-stone-200 shadow-2xl">
-              <img
-                src="\src\assets\banner.jpg"
-                alt="Colorful threads background"
-                className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-              />
+            <img src={banner} alt="Banner" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
               <div className="absolute inset-0 bg-linear-to-t from-stone-900/40 via-transparent to-transparent" />
             </div>
 
