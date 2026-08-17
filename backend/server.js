@@ -7,6 +7,7 @@ import categoryRoutes from "./routes/category.routes.js"
 import productRoutes from "./routes/product.routes.js"
 import reviewRoutes from "./routes/review.routes.js"
 import adminRoutes from "./routes/admin.routes.js"
+import createAdmin from "./scripts/createAdmin.js"
 
 dotenv.config()
 
@@ -35,7 +36,9 @@ const PORT = process.env.PORT || 5000
 const startServer = async () => {
   await connectDB()
 
-  app.listen(PORT, () => {
+  await createAdmin()
+
+  app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on port ${PORT}`)
   })
 }
