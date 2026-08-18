@@ -104,11 +104,11 @@ const Categories = () => {
               </div>
 
               {/* Mobile Scroll Indicator */}
-              <div className="mt-2 flex items-center justify-center gap-1.5">
+              {/* <div className="mt-2 flex items-center justify-center gap-1.5">
                 <span className="h-1.5 w-6 rounded-full bg-emerald-700" />
                 <span className="h-1.5 w-1.5 rounded-full bg-stone-300" />
                 <span className="h-1.5 w-1.5 rounded-full bg-stone-300" />
-              </div>
+              </div> */}
             </div>
           </Reveal>
         )}
